@@ -1,0 +1,817 @@
+tournament,stage,group,match_date,match_day,match_number,map,team,match_points,place_points,elim_points,total_points,notes
+PMGC 2026,Gauntlet,,2026-11-26 to 2026-11-27,All,TOTAL,Various,AK Gold Esports,108,45,63,108,Stage total only; per-match split not published on the source page
+PMGC 2026,Gauntlet,,2026-11-26 to 2026-11-27,All,TOTAL,Various,All Gamers,105,32,73,105,Stage total only; per-match split not published on the source page
+PMGC 2026,Gauntlet,,2026-11-26 to 2026-11-27,All,TOTAL,Various,4Thrives Esports,102,41,61,102,Stage total only; per-match split not published on the source page
+PMGC 2026,Gauntlet,,2026-11-26 to 2026-11-27,All,TOTAL,Various,S2G Esports,94,39,55,94,Stage total only; per-match split not published on the source page
+PMGC 2026,Gauntlet,,2026-11-26 to 2026-11-27,All,TOTAL,Various,Sharper Esports,93,44,49,93,Stage total only; per-match split not published on the source page
+PMGC 2026,Gauntlet,,2026-11-26 to 2026-11-27,All,TOTAL,Various,Team SouL,91,20,71,91,Stage total only; per-match split not published on the source page
+PMGC 2026,Gauntlet,,2026-11-26 to 2026-11-27,All,TOTAL,Various,Nongshim RedForce,82,28,54,82,Stage total only; per-match split not published on the source page
+PMGC 2026,Gauntlet,,2026-11-26 to 2026-11-27,All,TOTAL,Various,The MongolZ,78,18,60,78,Stage total only; per-match split not published on the source page
+PMGC 2026,Gauntlet,,2026-11-26 to 2026-11-27,All,TOTAL,Various,Gaming Stars Esports,71,20,51,71,Stage total only; per-match split not published on the source page
+PMGC 2026,Gauntlet,,2026-11-26 to 2026-11-27,All,TOTAL,Various,4K Esports,58,25,33,58,Stage total only; per-match split not published on the source page
+PMGC 2026,Gauntlet,,2026-11-26 to 2026-11-27,All,TOTAL,Various,Hustler Crew,54,18,36,54,Stage total only; per-match split not published on the source page
+PMGC 2026,Gauntlet,,2026-11-26 to 2026-11-27,All,TOTAL,Various,Aurora Gaming,54,14,40,54,Stage total only; per-match split not published on the source page
+PMGC 2026,Gauntlet,,2026-11-26 to 2026-11-27,All,TOTAL,Various,iKURD ESPORTS,54,7,47,54,Stage total only; per-match split not published on the source page
+PMGC 2026,Gauntlet,,2026-11-26 to 2026-11-27,All,TOTAL,Various,XForce Rejects,50,14,36,50,Stage total only; per-match split not published on the source page
+PMGC 2026,Gauntlet,,2026-11-26 to 2026-11-27,All,TOTAL,Various,Wolves Esports,49,11,38,49,Stage total only; per-match split not published on the source page
+PMGC 2026,Gauntlet,,2026-11-26 to 2026-11-27,All,TOTAL,Various,RoW Esports,43,8,35,43,Stage total only; per-match split not published on the source page
+PMGC 2026,Group Stage,Group Green,2026-11-29,Day 1,M1-M6,Various,Team Flash,70,,,70,Day 1 aggregate (M1-M6); per-match split not published on the source page
+PMGC 2026,Group Stage,Group Green,2026-11-29,Day 1,M1-M6,Various,OLD NOT,61,,,61,Day 1 aggregate (M1-M6); per-match split not published on the source page
+PMGC 2026,Group Stage,Group Green,2026-11-29,Day 1,M1-M6,Various,eArena,36,,,36,Day 1 aggregate (M1-M6); per-match split not published on the source page
+PMGC 2026,Group Stage,Group Green,2026-11-29,Day 1,M1-M6,Various,Nongshim RedForce,42,,,42,Day 1 aggregate (M1-M6); per-match split not published on the source page
+PMGC 2026,Group Stage,Group Green,2026-11-29,Day 1,M1-M6,Various,FURIA Esports,31,,,31,Day 1 aggregate (M1-M6); per-match split not published on the source page
+PMGC 2026,Group Stage,Group Green,2026-11-29,Day 1,M1-M6,Various,Nigma Galaxy MEA,51,,,51,Day 1 aggregate (M1-M6); per-match split not published on the source page
+PMGC 2026,Group Stage,Group Green,2026-11-29,Day 1,M1-M6,Various,Wolves Esports,39,,,39,Day 1 aggregate (M1-M6); per-match split not published on the source page
+PMGC 2026,Group Stage,Group Green,2026-11-29,Day 1,M1-M6,Various,4K Esports,36,,,36,Day 1 aggregate (M1-M6); per-match split not published on the source page
+PMGC 2026,Group Stage,Group Green,2026-11-29,Day 1,M1-M6,Various,XForce Rejects,53,,,53,Day 1 aggregate (M1-M6); per-match split not published on the source page
+PMGC 2026,Group Stage,Group Green,2026-11-29,Day 1,M1-M6,Various,BRX MSM Esports,31,,,31,Day 1 aggregate (M1-M6); per-match split not published on the source page
+PMGC 2026,Group Stage,Group Green,2026-11-29,Day 1,M1-M6,Various,AlUla Club Esports,27,,,27,Day 1 aggregate (M1-M6); per-match split not published on the source page
+PMGC 2026,Group Stage,Group Green,2026-11-29,Day 1,M1-M6,Various,Horaa Esports,27,,,27,Day 1 aggregate (M1-M6); per-match split not published on the source page
+PMGC 2026,Group Stage,Group Green,2026-11-29,Day 1,M1-M6,Various,Hustler Crew,21,,,21,Day 1 aggregate (M1-M6); per-match split not published on the source page
+PMGC 2026,Group Stage,Group Green,2026-11-29,Day 1,M1-M6,Various,DRX,31,,,31,Day 1 aggregate (M1-M6); per-match split not published on the source page
+PMGC 2026,Group Stage,Group Green,2026-11-29,Day 1,M1-M6,Various,Weibo Gaming,22,,,22,Day 1 aggregate (M1-M6); per-match split not published on the source page
+PMGC 2026,Group Stage,Group Green,2026-11-29,Day 1,M1-M6,Various,Boars Gaming,22,,,22,Day 1 aggregate (M1-M6); per-match split not published on the source page
+PMGC 2026,Group Stage,Group Green,2026-11-30,Day 2,M7,Rondo,Team Flash,7,41,78,119,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Green,2026-11-30,Day 2,M8,Erangel,Team Flash,14,41,78,119,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Green,2026-11-30,Day 2,M9,Erangel,Team Flash,8,41,78,119,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Green,2026-11-30,Day 2,M10,Erangel,Team Flash,7,41,78,119,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Green,2026-11-30,Day 2,M11,Miramar,Team Flash,4,41,78,119,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Green,2026-11-30,Day 2,M12,Miramar,Team Flash,9,41,78,119,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Green,2026-11-30,Day 2,M7,Rondo,OLD NOT,19,39,60,99,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Green,2026-11-30,Day 2,M8,Erangel,OLD NOT,6,39,60,99,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Green,2026-11-30,Day 2,M9,Erangel,OLD NOT,2,39,60,99,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Green,2026-11-30,Day 2,M10,Erangel,OLD NOT,5,39,60,99,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Green,2026-11-30,Day 2,M11,Miramar,OLD NOT,0,39,60,99,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Green,2026-11-30,Day 2,M12,Miramar,OLD NOT,6,39,60,99,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Green,2026-11-30,Day 2,M7,Rondo,eArena,15,32,59,91,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Green,2026-11-30,Day 2,M8,Erangel,eArena,3,32,59,91,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Green,2026-11-30,Day 2,M9,Erangel,eArena,20,32,59,91,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Green,2026-11-30,Day 2,M10,Erangel,eArena,2,32,59,91,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Green,2026-11-30,Day 2,M11,Miramar,eArena,2,32,59,91,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Green,2026-11-30,Day 2,M12,Miramar,eArena,13,32,59,91,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Green,2026-11-30,Day 2,M7,Rondo,Nongshim RedForce,4,18,71,89,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Green,2026-11-30,Day 2,M8,Erangel,Nongshim RedForce,4,18,71,89,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Green,2026-11-30,Day 2,M9,Erangel,Nongshim RedForce,7,18,71,89,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Green,2026-11-30,Day 2,M10,Erangel,Nongshim RedForce,9,18,71,89,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Green,2026-11-30,Day 2,M11,Miramar,Nongshim RedForce,17,18,71,89,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Green,2026-11-30,Day 2,M12,Miramar,Nongshim RedForce,6,18,71,89,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Green,2026-11-30,Day 2,M7,Rondo,FURIA Esports,2,31,48,79,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Green,2026-11-30,Day 2,M8,Erangel,FURIA Esports,18,31,48,79,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Green,2026-11-30,Day 2,M9,Erangel,FURIA Esports,16,31,48,79,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Green,2026-11-30,Day 2,M10,Erangel,FURIA Esports,11,31,48,79,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Green,2026-11-30,Day 2,M11,Miramar,FURIA Esports,0,31,48,79,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Green,2026-11-30,Day 2,M12,Miramar,FURIA Esports,1,31,48,79,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Green,2026-11-30,Day 2,M7,Rondo,Nigma Galaxy MEA,3,22,55,77,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Green,2026-11-30,Day 2,M8,Erangel,Nigma Galaxy MEA,12,22,55,77,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Green,2026-11-30,Day 2,M9,Erangel,Nigma Galaxy MEA,2,22,55,77,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Green,2026-11-30,Day 2,M10,Erangel,Nigma Galaxy MEA,2,22,55,77,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Green,2026-11-30,Day 2,M11,Miramar,Nigma Galaxy MEA,2,22,55,77,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Green,2026-11-30,Day 2,M12,Miramar,Nigma Galaxy MEA,5,22,55,77,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Green,2026-11-30,Day 2,M7,Rondo,Wolves Esports,16,32,45,77,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Green,2026-11-30,Day 2,M8,Erangel,Wolves Esports,4,32,45,77,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Green,2026-11-30,Day 2,M9,Erangel,Wolves Esports,5,32,45,77,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Green,2026-11-30,Day 2,M10,Erangel,Wolves Esports,4,32,45,77,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Green,2026-11-30,Day 2,M11,Miramar,Wolves Esports,6,32,45,77,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Green,2026-11-30,Day 2,M12,Miramar,Wolves Esports,3,32,45,77,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Green,2026-11-30,Day 2,M7,Rondo,4K Esports,12,20,51,71,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Green,2026-11-30,Day 2,M8,Erangel,4K Esports,3,20,51,71,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Green,2026-11-30,Day 2,M9,Erangel,4K Esports,4,20,51,71,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Green,2026-11-30,Day 2,M10,Erangel,4K Esports,5,20,51,71,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Green,2026-11-30,Day 2,M11,Miramar,4K Esports,10,20,51,71,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Green,2026-11-30,Day 2,M12,Miramar,4K Esports,1,20,51,71,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Green,2026-11-30,Day 2,M7,Rondo,XForce Rejects,2,21,49,70,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Green,2026-11-30,Day 2,M8,Erangel,XForce Rejects,1,21,49,70,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Green,2026-11-30,Day 2,M9,Erangel,XForce Rejects,4,21,49,70,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Green,2026-11-30,Day 2,M10,Erangel,XForce Rejects,3,21,49,70,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Green,2026-11-30,Day 2,M11,Miramar,XForce Rejects,5,21,49,70,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Green,2026-11-30,Day 2,M12,Miramar,XForce Rejects,2,21,49,70,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Green,2026-11-30,Day 2,M7,Rondo,BRX MSM Esports,7,20,50,70,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Green,2026-11-30,Day 2,M8,Erangel,BRX MSM Esports,1,20,50,70,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Green,2026-11-30,Day 2,M9,Erangel,BRX MSM Esports,1,20,50,70,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Green,2026-11-30,Day 2,M10,Erangel,BRX MSM Esports,2,20,50,70,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Green,2026-11-30,Day 2,M11,Miramar,BRX MSM Esports,6,20,50,70,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Green,2026-11-30,Day 2,M12,Miramar,BRX MSM Esports,22,20,50,70,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Green,2026-11-30,Day 2,M7,Rondo,AlUla Club Esports,14,24,46,70,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Green,2026-11-30,Day 2,M8,Erangel,AlUla Club Esports,1,24,46,70,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Green,2026-11-30,Day 2,M9,Erangel,AlUla Club Esports,1,24,46,70,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Green,2026-11-30,Day 2,M10,Erangel,AlUla Club Esports,15,24,46,70,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Green,2026-11-30,Day 2,M11,Miramar,AlUla Club Esports,6,24,46,70,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Green,2026-11-30,Day 2,M12,Miramar,AlUla Club Esports,6,24,46,70,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Green,2026-11-30,Day 2,M7,Rondo,Horaa Esports,10,22,43,65,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Green,2026-11-30,Day 2,M8,Erangel,Horaa Esports,1,22,43,65,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Green,2026-11-30,Day 2,M9,Erangel,Horaa Esports,1,22,43,65,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Green,2026-11-30,Day 2,M10,Erangel,Horaa Esports,1,22,43,65,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Green,2026-11-30,Day 2,M11,Miramar,Horaa Esports,23,22,43,65,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Green,2026-11-30,Day 2,M12,Miramar,Horaa Esports,2,22,43,65,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Green,2026-11-30,Day 2,M7,Rondo,Hustler Crew,4,29,34,63,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Green,2026-11-30,Day 2,M8,Erangel,Hustler Crew,10,29,34,63,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Green,2026-11-30,Day 2,M9,Erangel,Hustler Crew,3,29,34,63,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Green,2026-11-30,Day 2,M10,Erangel,Hustler Crew,18,29,34,63,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Green,2026-11-30,Day 2,M11,Miramar,Hustler Crew,2,29,34,63,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Green,2026-11-30,Day 2,M12,Miramar,Hustler Crew,5,29,34,63,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Green,2026-11-30,Day 2,M7,Rondo,DRX,3,13,40,53,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Green,2026-11-30,Day 2,M8,Erangel,DRX,7,13,40,53,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Green,2026-11-30,Day 2,M9,Erangel,DRX,6,13,40,53,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Green,2026-11-30,Day 2,M10,Erangel,DRX,2,13,40,53,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Green,2026-11-30,Day 2,M11,Miramar,DRX,4,13,40,53,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Green,2026-11-30,Day 2,M12,Miramar,DRX,0,13,40,53,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Green,2026-11-30,Day 2,M7,Rondo,Weibo Gaming,7,14,37,51,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Green,2026-11-30,Day 2,M8,Erangel,Weibo Gaming,6,14,37,51,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Green,2026-11-30,Day 2,M9,Erangel,Weibo Gaming,11,14,37,51,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Green,2026-11-30,Day 2,M10,Erangel,Weibo Gaming,2,14,37,51,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Green,2026-11-30,Day 2,M11,Miramar,Weibo Gaming,1,14,37,51,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Green,2026-11-30,Day 2,M12,Miramar,Weibo Gaming,2,14,37,51,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Green,2026-11-30,Day 2,M7,Rondo,Boars Gaming,6,6,38,44,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Green,2026-11-30,Day 2,M8,Erangel,Boars Gaming,1,6,38,44,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Green,2026-11-30,Day 2,M9,Erangel,Boars Gaming,1,6,38,44,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Green,2026-11-30,Day 2,M10,Erangel,Boars Gaming,5,6,38,44,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Green,2026-11-30,Day 2,M11,Miramar,Boars Gaming,3,6,38,44,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Green,2026-11-30,Day 2,M12,Miramar,Boars Gaming,6,6,38,44,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-02,Day 1,M1,Rondo,Gaming Stars Esports,24,27,45,72,Day 1 totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-02,Day 1,M2,Erangel,Gaming Stars Esports,6,27,45,72,Day 1 totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-02,Day 1,M3,Erangel,Gaming Stars Esports,23,27,45,72,Day 1 totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-02,Day 1,M4,Erangel,Gaming Stars Esports,3,27,45,72,Day 1 totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-02,Day 1,M5,Miramar,Gaming Stars Esports,8,27,45,72,Day 1 totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-02,Day 1,M6,Miramar,Gaming Stars Esports,8,27,45,72,Day 1 totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-02,Day 1,M1,Rondo,Alpha7 Esports,3,17,46,63,Day 1 totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-02,Day 1,M2,Erangel,Alpha7 Esports,6,17,46,63,Day 1 totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-02,Day 1,M3,Erangel,Alpha7 Esports,16,17,46,63,Day 1 totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-02,Day 1,M4,Erangel,Alpha7 Esports,0,17,46,63,Day 1 totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-02,Day 1,M5,Miramar,Alpha7 Esports,21,17,46,63,Day 1 totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-02,Day 1,M6,Miramar,Alpha7 Esports,17,17,46,63,Day 1 totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-02,Day 1,M1,Rondo,Dplus,4,25,30,55,Day 1 totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-02,Day 1,M2,Erangel,Dplus,24,25,30,55,Day 1 totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-02,Day 1,M3,Erangel,Dplus,3,25,30,55,Day 1 totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-02,Day 1,M4,Erangel,Dplus,17,25,30,55,Day 1 totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-02,Day 1,M5,Miramar,Dplus,7,25,30,55,Day 1 totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-02,Day 1,M6,Miramar,Dplus,0,25,30,55,Day 1 totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-02,Day 1,M1,Rondo,LGD Gaming,19,20,33,53,Day 1 totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-02,Day 1,M2,Erangel,LGD Gaming,0,20,33,53,Day 1 totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-02,Day 1,M3,Erangel,LGD Gaming,0,20,33,53,Day 1 totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-02,Day 1,M4,Erangel,LGD Gaming,8,20,33,53,Day 1 totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-02,Day 1,M5,Miramar,LGD Gaming,0,20,33,53,Day 1 totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-02,Day 1,M6,Miramar,LGD Gaming,26,20,33,53,Day 1 totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-02,Day 1,M1,Rondo,VARREL,13,20,22,42,Day 1 totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-02,Day 1,M2,Erangel,VARREL,11,20,22,42,Day 1 totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-02,Day 1,M3,Erangel,VARREL,6,20,22,42,Day 1 totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-02,Day 1,M4,Erangel,VARREL,3,20,22,42,Day 1 totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-02,Day 1,M5,Miramar,VARREL,4,20,22,42,Day 1 totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-02,Day 1,M6,Miramar,VARREL,5,20,22,42,Day 1 totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-02,Day 1,M1,Rondo,Aurora Gaming,3,7,30,37,Day 1 totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-02,Day 1,M2,Erangel,Aurora Gaming,12,7,30,37,Day 1 totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-02,Day 1,M3,Erangel,Aurora Gaming,5,7,30,37,Day 1 totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-02,Day 1,M4,Erangel,Aurora Gaming,10,7,30,37,Day 1 totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-02,Day 1,M5,Miramar,Aurora Gaming,6,7,30,37,Day 1 totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-02,Day 1,M6,Miramar,Aurora Gaming,1,7,30,37,Day 1 totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-02,Day 1,M1,Rondo,RoW Esports,10,9,26,35,Day 1 totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-02,Day 1,M2,Erangel,RoW Esports,3,9,26,35,Day 1 totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-02,Day 1,M3,Erangel,RoW Esports,8,9,26,35,Day 1 totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-02,Day 1,M4,Erangel,RoW Esports,11,9,26,35,Day 1 totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-02,Day 1,M5,Miramar,RoW Esports,3,9,26,35,Day 1 totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-02,Day 1,M6,Miramar,RoW Esports,0,9,26,35,Day 1 totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-02,Day 1,M1,Rondo,Geekay Esports,2,16,17,33,Day 1 totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-02,Day 1,M2,Erangel,Geekay Esports,1,16,17,33,Day 1 totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-02,Day 1,M3,Erangel,Geekay Esports,13,16,17,33,Day 1 totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-02,Day 1,M4,Erangel,Geekay Esports,7,16,17,33,Day 1 totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-02,Day 1,M5,Miramar,Geekay Esports,9,16,17,33,Day 1 totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-02,Day 1,M6,Miramar,Geekay Esports,1,16,17,33,Day 1 totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-02,Day 1,M1,Rondo,Selibon Esports,5,9,22,31,Day 1 totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-02,Day 1,M2,Erangel,Selibon Esports,0,9,22,31,Day 1 totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-02,Day 1,M3,Erangel,Selibon Esports,3,9,22,31,Day 1 totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-02,Day 1,M4,Erangel,Selibon Esports,9,9,22,31,Day 1 totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-02,Day 1,M5,Miramar,Selibon Esports,11,9,22,31,Day 1 totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-02,Day 1,M6,Miramar,Selibon Esports,3,9,22,31,Day 1 totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-02,Day 1,M1,Rondo,Trained to Kill,7,9,22,31,Day 1 totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-02,Day 1,M2,Erangel,Trained to Kill,12,9,22,31,Day 1 totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-02,Day 1,M3,Erangel,Trained to Kill,3,9,22,31,Day 1 totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-02,Day 1,M4,Erangel,Trained to Kill,0,9,22,31,Day 1 totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-02,Day 1,M5,Miramar,Trained to Kill,2,9,22,31,Day 1 totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-02,Day 1,M6,Miramar,Trained to Kill,7,9,22,31,Day 1 totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-02,Day 1,M1,Rondo,The MongolZ,10,8,21,29,Day 1 totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-02,Day 1,M2,Erangel,The MongolZ,2,8,21,29,Day 1 totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-02,Day 1,M3,Erangel,The MongolZ,1,8,21,29,Day 1 totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-02,Day 1,M4,Erangel,The MongolZ,13,8,21,29,Day 1 totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-02,Day 1,M5,Miramar,The MongolZ,3,8,21,29,Day 1 totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-02,Day 1,M6,Miramar,The MongolZ,0,8,21,29,Day 1 totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-02,Day 1,M1,Rondo,BUF Esports,13,8,17,25,Day 1 totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-02,Day 1,M2,Erangel,BUF Esports,0,8,17,25,Day 1 totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-02,Day 1,M3,Erangel,BUF Esports,2,8,17,25,Day 1 totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-02,Day 1,M4,Erangel,BUF Esports,2,8,17,25,Day 1 totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-02,Day 1,M5,Miramar,BUF Esports,1,8,17,25,Day 1 totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-02,Day 1,M6,Miramar,BUF Esports,7,8,17,25,Day 1 totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-02,Day 1,M1,Rondo,Bigetron by Vitality,7,8,15,23,Day 1 totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-02,Day 1,M2,Erangel,Bigetron by Vitality,2,8,15,23,Day 1 totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-02,Day 1,M3,Erangel,Bigetron by Vitality,1,8,15,23,Day 1 totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-02,Day 1,M4,Erangel,Bigetron by Vitality,5,8,15,23,Day 1 totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-02,Day 1,M5,Miramar,Bigetron by Vitality,5,8,15,23,Day 1 totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-02,Day 1,M6,Miramar,Bigetron by Vitality,3,8,15,23,Day 1 totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-02,Day 1,M1,Rondo,GOAT Team,1,7,16,23,Day 1 totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-02,Day 1,M2,Erangel,GOAT Team,7,7,16,23,Day 1 totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-02,Day 1,M3,Erangel,GOAT Team,4,7,16,23,Day 1 totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-02,Day 1,M4,Erangel,GOAT Team,0,7,16,23,Day 1 totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-02,Day 1,M5,Miramar,GOAT Team,4,7,16,23,Day 1 totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-02,Day 1,M6,Miramar,GOAT Team,7,7,16,23,Day 1 totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-02,Day 1,M1,Rondo,R8 Esports,5,2,21,23,Day 1 totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-02,Day 1,M2,Erangel,R8 Esports,6,2,21,23,Day 1 totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-02,Day 1,M3,Erangel,R8 Esports,2,2,21,23,Day 1 totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-02,Day 1,M4,Erangel,R8 Esports,4,2,21,23,Day 1 totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-02,Day 1,M5,Miramar,R8 Esports,3,2,21,23,Day 1 totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-02,Day 1,M6,Miramar,R8 Esports,3,2,21,23,Day 1 totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-02,Day 1,M1,Rondo,iKURD ESPORTS,7,0,11,11,Day 1 totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-02,Day 1,M2,Erangel,iKURD ESPORTS,1,0,11,11,Day 1 totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-02,Day 1,M3,Erangel,iKURD ESPORTS,1,0,11,11,Day 1 totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-02,Day 1,M4,Erangel,iKURD ESPORTS,0,0,11,11,Day 1 totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-02,Day 1,M5,Miramar,iKURD ESPORTS,1,0,11,11,Day 1 totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-02,Day 1,M6,Miramar,iKURD ESPORTS,1,0,11,11,Day 1 totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-03,Day 2,M7,Rondo,Alpha7 Esports,20,38,89,127,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-03,Day 2,M8,Erangel,Alpha7 Esports,5,38,89,127,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-03,Day 2,M9,Erangel,Alpha7 Esports,12,38,89,127,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-03,Day 2,M10,Erangel,Alpha7 Esports,3,38,89,127,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-03,Day 2,M11,Miramar,Alpha7 Esports,24,38,89,127,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-03,Day 2,M12,Miramar,Alpha7 Esports,0,38,89,127,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-03,Day 2,M7,Rondo,Dplus,8,47,66,113,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-03,Day 2,M8,Erangel,Dplus,6,47,66,113,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-03,Day 2,M9,Erangel,Dplus,23,47,66,113,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-03,Day 2,M10,Erangel,Dplus,6,47,66,113,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-03,Day 2,M11,Miramar,Dplus,13,47,66,113,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-03,Day 2,M12,Miramar,Dplus,2,47,66,113,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-03,Day 2,M7,Rondo,Gaming Stars Esports,6,36,60,96,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-03,Day 2,M8,Erangel,Gaming Stars Esports,4,36,60,96,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-03,Day 2,M9,Erangel,Gaming Stars Esports,3,36,60,96,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-03,Day 2,M10,Erangel,Gaming Stars Esports,6,36,60,96,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-03,Day 2,M11,Miramar,Gaming Stars Esports,3,36,60,96,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-03,Day 2,M12,Miramar,Gaming Stars Esports,2,36,60,96,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-03,Day 2,M7,Rondo,Selibon Esports,17,35,55,90,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-03,Day 2,M8,Erangel,Selibon Esports,8,35,55,90,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-03,Day 2,M9,Erangel,Selibon Esports,13,35,55,90,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-03,Day 2,M10,Erangel,Selibon Esports,10,35,55,90,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-03,Day 2,M11,Miramar,Selibon Esports,1,35,55,90,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-03,Day 2,M12,Miramar,Selibon Esports,10,35,55,90,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-03,Day 2,M7,Rondo,LGD Gaming,13,35,55,90,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-03,Day 2,M8,Erangel,LGD Gaming,8,35,55,90,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-03,Day 2,M9,Erangel,LGD Gaming,3,35,55,90,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-03,Day 2,M10,Erangel,LGD Gaming,3,35,55,90,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-03,Day 2,M11,Miramar,LGD Gaming,3,35,55,90,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-03,Day 2,M12,Miramar,LGD Gaming,7,35,55,90,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-03,Day 2,M7,Rondo,Aurora Gaming,1,18,63,81,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-03,Day 2,M8,Erangel,Aurora Gaming,24,18,63,81,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-03,Day 2,M9,Erangel,Aurora Gaming,0,18,63,81,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-03,Day 2,M10,Erangel,Aurora Gaming,0,18,63,81,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-03,Day 2,M11,Miramar,Aurora Gaming,9,18,63,81,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-03,Day 2,M12,Miramar,Aurora Gaming,10,18,63,81,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-03,Day 2,M7,Rondo,RoW Esports,9,19,58,77,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-03,Day 2,M8,Erangel,RoW Esports,14,19,58,77,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-03,Day 2,M9,Erangel,RoW Esports,6,19,58,77,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-03,Day 2,M10,Erangel,RoW Esports,1,19,58,77,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-03,Day 2,M11,Miramar,RoW Esports,2,19,58,77,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-03,Day 2,M12,Miramar,RoW Esports,10,19,58,77,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-03,Day 2,M7,Rondo,Bigetron by Vitality,12,25,50,75,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-03,Day 2,M8,Erangel,Bigetron by Vitality,5,25,50,75,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-03,Day 2,M9,Erangel,Bigetron by Vitality,0,25,50,75,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-03,Day 2,M10,Erangel,Bigetron by Vitality,26,25,50,75,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-03,Day 2,M11,Miramar,Bigetron by Vitality,5,25,50,75,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-03,Day 2,M12,Miramar,Bigetron by Vitality,4,25,50,75,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-03,Day 2,M7,Rondo,Trained to Kill,9,22,46,68,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-03,Day 2,M8,Erangel,Trained to Kill,4,22,46,68,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-03,Day 2,M9,Erangel,Trained to Kill,6,22,46,68,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-03,Day 2,M10,Erangel,Trained to Kill,7,22,46,68,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-03,Day 2,M11,Miramar,Trained to Kill,11,22,46,68,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-03,Day 2,M12,Miramar,Trained to Kill,0,22,46,68,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-03,Day 2,M7,Rondo,The MongolZ,7,22,44,66,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-03,Day 2,M8,Erangel,The MongolZ,2,22,44,66,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-03,Day 2,M9,Erangel,The MongolZ,2,22,44,66,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-03,Day 2,M10,Erangel,The MongolZ,6,22,44,66,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-03,Day 2,M11,Miramar,The MongolZ,2,22,44,66,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-03,Day 2,M12,Miramar,The MongolZ,18,22,44,66,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-03,Day 2,M7,Rondo,VARREL,4,23,33,56,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-03,Day 2,M8,Erangel,VARREL,1,23,33,56,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-03,Day 2,M9,Erangel,VARREL,0,23,33,56,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-03,Day 2,M10,Erangel,VARREL,4,23,33,56,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-03,Day 2,M11,Miramar,VARREL,0,23,33,56,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-03,Day 2,M12,Miramar,VARREL,5,23,33,56,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-03,Day 2,M7,Rondo,GOAT Team,5,15,40,55,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-03,Day 2,M8,Erangel,GOAT Team,4,15,40,55,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-03,Day 2,M9,Erangel,GOAT Team,4,15,40,55,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-03,Day 2,M10,Erangel,GOAT Team,1,15,40,55,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-03,Day 2,M11,Miramar,GOAT Team,0,15,40,55,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-03,Day 2,M12,Miramar,GOAT Team,18,15,40,55,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-03,Day 2,M7,Rondo,Geekay Esports,4,23,28,51,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-03,Day 2,M8,Erangel,Geekay Esports,0,23,28,51,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-03,Day 2,M9,Erangel,Geekay Esports,2,23,28,51,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-03,Day 2,M10,Erangel,Geekay Esports,7,23,28,51,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-03,Day 2,M11,Miramar,Geekay Esports,3,23,28,51,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-03,Day 2,M12,Miramar,Geekay Esports,2,23,28,51,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-03,Day 2,M7,Rondo,R8 Esports,6,12,38,50,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-03,Day 2,M8,Erangel,R8 Esports,4,12,38,50,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-03,Day 2,M9,Erangel,R8 Esports,9,12,38,50,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-03,Day 2,M10,Erangel,R8 Esports,1,12,38,50,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-03,Day 2,M11,Miramar,R8 Esports,7,12,38,50,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-03,Day 2,M12,Miramar,R8 Esports,0,12,38,50,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-03,Day 2,M7,Rondo,BUF Esports,6,11,38,49,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-03,Day 2,M8,Erangel,BUF Esports,1,11,38,49,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-03,Day 2,M9,Erangel,BUF Esports,5,11,38,49,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-03,Day 2,M10,Erangel,BUF Esports,9,11,38,49,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-03,Day 2,M11,Miramar,BUF Esports,2,11,38,49,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-03,Day 2,M12,Miramar,BUF Esports,1,11,38,49,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-03,Day 2,M7,Rondo,iKURD ESPORTS,5,3,26,29,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-03,Day 2,M8,Erangel,iKURD ESPORTS,1,3,26,29,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-03,Day 2,M9,Erangel,iKURD ESPORTS,3,3,26,29,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-03,Day 2,M10,Erangel,iKURD ESPORTS,0,3,26,29,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-03,Day 2,M11,Miramar,iKURD ESPORTS,4,3,26,29,Stage final totals in place/elim/total columns
+PMGC 2026,Group Stage,Group Red,2026-12-03,Day 2,M12,Miramar,iKURD ESPORTS,5,3,26,29,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-05,Day 1,M1,Rondo,Nongshim RedForce,10,43,100,143,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-05,Day 1,M2,Erangel,Nongshim RedForce,9,43,100,143,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-05,Day 1,M3,Erangel,Nongshim RedForce,12,43,100,143,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-05,Day 1,M4,Erangel,Nongshim RedForce,1,43,100,143,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-05,Day 1,M5,Miramar,Nongshim RedForce,7,43,100,143,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-05,Day 1,M6,Miramar,Nongshim RedForce,10,43,100,143,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-06,Day 2,M7,Rondo,Nongshim RedForce,23,43,100,143,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-06,Day 2,M8,Erangel,Nongshim RedForce,6,43,100,143,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-06,Day 2,M9,Erangel,Nongshim RedForce,16,43,100,143,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-06,Day 2,M10,Erangel,Nongshim RedForce,25,43,100,143,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-06,Day 2,M11,Miramar,Nongshim RedForce,12,43,100,143,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-06,Day 2,M12,Miramar,Nongshim RedForce,12,43,100,143,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-05,Day 1,M1,Rondo,Nigma Galaxy MEA,10,31,66,97,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-05,Day 1,M2,Erangel,Nigma Galaxy MEA,4,31,66,97,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-05,Day 1,M3,Erangel,Nigma Galaxy MEA,20,31,66,97,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-05,Day 1,M4,Erangel,Nigma Galaxy MEA,1,31,66,97,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-05,Day 1,M5,Miramar,Nigma Galaxy MEA,5,31,66,97,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-05,Day 1,M6,Miramar,Nigma Galaxy MEA,20,31,66,97,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-06,Day 2,M7,Rondo,Nigma Galaxy MEA,11,31,66,97,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-06,Day 2,M8,Erangel,Nigma Galaxy MEA,9,31,66,97,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-06,Day 2,M9,Erangel,Nigma Galaxy MEA,6,31,66,97,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-06,Day 2,M10,Erangel,Nigma Galaxy MEA,3,31,66,97,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-06,Day 2,M11,Miramar,Nigma Galaxy MEA,3,31,66,97,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-06,Day 2,M12,Miramar,Nigma Galaxy MEA,5,31,66,97,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-05,Day 1,M1,Rondo,BRX MSM Esports,5,36,59,95,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-05,Day 1,M2,Erangel,BRX MSM Esports,4,36,59,95,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-05,Day 1,M3,Erangel,BRX MSM Esports,1,36,59,95,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-05,Day 1,M4,Erangel,BRX MSM Esports,3,36,59,95,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-05,Day 1,M5,Miramar,BRX MSM Esports,15,36,59,95,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-05,Day 1,M6,Miramar,BRX MSM Esports,1,36,59,95,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-06,Day 2,M7,Rondo,BRX MSM Esports,27,36,59,95,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-06,Day 2,M8,Erangel,BRX MSM Esports,4,36,59,95,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-06,Day 2,M9,Erangel,BRX MSM Esports,8,36,59,95,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-06,Day 2,M10,Erangel,BRX MSM Esports,0,36,59,95,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-06,Day 2,M11,Miramar,BRX MSM Esports,24,36,59,95,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-06,Day 2,M12,Miramar,BRX MSM Esports,3,36,59,95,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-05,Day 1,M1,Rondo,RoW Esports,22,25,70,95,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-05,Day 1,M2,Erangel,RoW Esports,12,25,70,95,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-05,Day 1,M3,Erangel,RoW Esports,0,25,70,95,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-05,Day 1,M4,Erangel,RoW Esports,18,25,70,95,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-05,Day 1,M5,Miramar,RoW Esports,4,25,70,95,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-05,Day 1,M6,Miramar,RoW Esports,3,25,70,95,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-06,Day 2,M7,Rondo,RoW Esports,14,25,70,95,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-06,Day 2,M8,Erangel,RoW Esports,1,25,70,95,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-06,Day 2,M9,Erangel,RoW Esports,1,25,70,95,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-06,Day 2,M10,Erangel,RoW Esports,16,25,70,95,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-06,Day 2,M11,Miramar,RoW Esports,0,25,70,95,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-06,Day 2,M12,Miramar,RoW Esports,4,25,70,95,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-05,Day 1,M1,Rondo,The MongolZ,13,38,51,89,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-05,Day 1,M2,Erangel,The MongolZ,11,38,51,89,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-05,Day 1,M3,Erangel,The MongolZ,2,38,51,89,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-05,Day 1,M4,Erangel,The MongolZ,21,38,51,89,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-05,Day 1,M5,Miramar,The MongolZ,17,38,51,89,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-05,Day 1,M6,Miramar,The MongolZ,1,38,51,89,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-06,Day 2,M7,Rondo,The MongolZ,7,38,51,89,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-06,Day 2,M8,Erangel,The MongolZ,0,38,51,89,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-06,Day 2,M9,Erangel,The MongolZ,1,38,51,89,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-06,Day 2,M10,Erangel,The MongolZ,6,38,51,89,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-06,Day 2,M11,Miramar,The MongolZ,10,38,51,89,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-06,Day 2,M12,Miramar,The MongolZ,0,38,51,89,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-05,Day 1,M1,Rondo,FURIA Esports,0,32,47,79,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-05,Day 1,M2,Erangel,FURIA Esports,0,32,47,79,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-05,Day 1,M3,Erangel,FURIA Esports,2,32,47,79,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-05,Day 1,M4,Erangel,FURIA Esports,2,32,47,79,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-05,Day 1,M5,Miramar,FURIA Esports,9,32,47,79,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-05,Day 1,M6,Miramar,FURIA Esports,0,32,47,79,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-06,Day 2,M7,Rondo,FURIA Esports,8,32,47,79,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-06,Day 2,M8,Erangel,FURIA Esports,16,32,47,79,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-06,Day 2,M9,Erangel,FURIA Esports,11,32,47,79,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-06,Day 2,M10,Erangel,FURIA Esports,8,32,47,79,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-06,Day 2,M11,Miramar,FURIA Esports,4,32,47,79,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-06,Day 2,M12,Miramar,FURIA Esports,19,32,47,79,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-05,Day 1,M1,Rondo,4K Esports,12,25,52,77,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-05,Day 1,M2,Erangel,4K Esports,6,25,52,77,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-05,Day 1,M3,Erangel,4K Esports,10,25,52,77,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-05,Day 1,M4,Erangel,4K Esports,0,25,52,77,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-05,Day 1,M5,Miramar,4K Esports,11,25,52,77,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-05,Day 1,M6,Miramar,4K Esports,12,25,52,77,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-06,Day 2,M7,Rondo,4K Esports,12,25,52,77,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-06,Day 2,M8,Erangel,4K Esports,7,25,52,77,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-06,Day 2,M9,Erangel,4K Esports,2,25,52,77,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-06,Day 2,M10,Erangel,4K Esports,2,25,52,77,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-06,Day 2,M11,Miramar,4K Esports,3,25,52,77,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-06,Day 2,M12,Miramar,4K Esports,0,25,52,77,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-05,Day 1,M1,Rondo,Bigetron by Vitality,18,26,49,75,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-05,Day 1,M2,Erangel,Bigetron by Vitality,2,26,49,75,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-05,Day 1,M3,Erangel,Bigetron by Vitality,7,26,49,75,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-05,Day 1,M4,Erangel,Bigetron by Vitality,17,26,49,75,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-05,Day 1,M5,Miramar,Bigetron by Vitality,3,26,49,75,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-05,Day 1,M6,Miramar,Bigetron by Vitality,4,26,49,75,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-06,Day 2,M7,Rondo,Bigetron by Vitality,3,26,49,75,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-06,Day 2,M8,Erangel,Bigetron by Vitality,3,26,49,75,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-06,Day 2,M9,Erangel,Bigetron by Vitality,6,26,49,75,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-06,Day 2,M10,Erangel,Bigetron by Vitality,7,26,49,75,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-06,Day 2,M11,Miramar,Bigetron by Vitality,5,26,49,75,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-06,Day 2,M12,Miramar,Bigetron by Vitality,0,26,49,75,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-05,Day 1,M1,Rondo,Wolves Esports,10,24,47,71,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-05,Day 1,M2,Erangel,Wolves Esports,4,24,47,71,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-05,Day 1,M3,Erangel,Wolves Esports,2,24,47,71,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-05,Day 1,M4,Erangel,Wolves Esports,0,24,47,71,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-05,Day 1,M5,Miramar,Wolves Esports,0,24,47,71,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-05,Day 1,M6,Miramar,Wolves Esports,0,24,47,71,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-06,Day 2,M7,Rondo,Wolves Esports,2,24,47,71,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-06,Day 2,M8,Erangel,Wolves Esports,21,24,47,71,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-06,Day 2,M9,Erangel,Wolves Esports,16,24,47,71,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-06,Day 2,M10,Erangel,Wolves Esports,0,24,47,71,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-06,Day 2,M11,Miramar,Wolves Esports,6,24,47,71,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-06,Day 2,M12,Miramar,Wolves Esports,10,24,47,71,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-05,Day 1,M1,Rondo,AlUla Club Esports,1,31,39,70,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-05,Day 1,M2,Erangel,AlUla Club Esports,18,31,39,70,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-05,Day 1,M3,Erangel,AlUla Club Esports,1,31,39,70,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-05,Day 1,M4,Erangel,AlUla Club Esports,5,31,39,70,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-05,Day 1,M5,Miramar,AlUla Club Esports,8,31,39,70,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-05,Day 1,M6,Miramar,AlUla Club Esports,1,31,39,70,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-06,Day 2,M7,Rondo,AlUla Club Esports,11,31,39,70,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-06,Day 2,M8,Erangel,AlUla Club Esports,5,31,39,70,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-06,Day 2,M9,Erangel,AlUla Club Esports,0,31,39,70,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-06,Day 2,M10,Erangel,AlUla Club Esports,3,31,39,70,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-06,Day 2,M11,Miramar,AlUla Club Esports,10,31,39,70,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-06,Day 2,M12,Miramar,AlUla Club Esports,7,31,39,70,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-05,Day 1,M1,Rondo,Aurora Gaming,1,13,51,64,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-05,Day 1,M2,Erangel,Aurora Gaming,13,13,51,64,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-05,Day 1,M3,Erangel,Aurora Gaming,16,13,51,64,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-05,Day 1,M4,Erangel,Aurora Gaming,4,13,51,64,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-05,Day 1,M5,Miramar,Aurora Gaming,2,13,51,64,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-05,Day 1,M6,Miramar,Aurora Gaming,2,13,51,64,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-06,Day 2,M7,Rondo,Aurora Gaming,6,13,51,64,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-06,Day 2,M8,Erangel,Aurora Gaming,3,13,51,64,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-06,Day 2,M9,Erangel,Aurora Gaming,8,13,51,64,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-06,Day 2,M10,Erangel,Aurora Gaming,0,13,51,64,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-06,Day 2,M11,Miramar,Aurora Gaming,3,13,51,64,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-06,Day 2,M12,Miramar,Aurora Gaming,6,13,51,64,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-05,Day 1,M1,Rondo,Selibon Esports,2,18,41,59,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-05,Day 1,M2,Erangel,Selibon Esports,0,18,41,59,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-05,Day 1,M3,Erangel,Selibon Esports,5,18,41,59,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-05,Day 1,M4,Erangel,Selibon Esports,13,18,41,59,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-05,Day 1,M5,Miramar,Selibon Esports,4,18,41,59,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-05,Day 1,M6,Miramar,Selibon Esports,3,18,41,59,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-06,Day 2,M7,Rondo,Selibon Esports,6,18,41,59,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-06,Day 2,M8,Erangel,Selibon Esports,4,18,41,59,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-06,Day 2,M9,Erangel,Selibon Esports,3,18,41,59,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-06,Day 2,M10,Erangel,Selibon Esports,2,18,41,59,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-06,Day 2,M11,Miramar,Selibon Esports,5,18,41,59,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-06,Day 2,M12,Miramar,Selibon Esports,12,18,41,59,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-05,Day 1,M1,Rondo,Trained to Kill,4,18,37,55,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-05,Day 1,M2,Erangel,Trained to Kill,0,18,37,55,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-05,Day 1,M3,Erangel,Trained to Kill,1,18,37,55,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-05,Day 1,M4,Erangel,Trained to Kill,3,18,37,55,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-05,Day 1,M5,Miramar,Trained to Kill,6,18,37,55,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-05,Day 1,M6,Miramar,Trained to Kill,14,18,37,55,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-06,Day 2,M7,Rondo,Trained to Kill,2,18,37,55,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-06,Day 2,M8,Erangel,Trained to Kill,6,18,37,55,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-06,Day 2,M9,Erangel,Trained to Kill,1,18,37,55,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-06,Day 2,M10,Erangel,Trained to Kill,7,18,37,55,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-06,Day 2,M11,Miramar,Trained to Kill,4,18,37,55,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-06,Day 2,M12,Miramar,Trained to Kill,7,18,37,55,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-05,Day 1,M1,Rondo,LGD Gaming,13,8,34,42,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-05,Day 1,M2,Erangel,LGD Gaming,5,8,34,42,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-05,Day 1,M3,Erangel,LGD Gaming,4,8,34,42,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-05,Day 1,M4,Erangel,LGD Gaming,1,8,34,42,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-05,Day 1,M5,Miramar,LGD Gaming,1,8,34,42,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-05,Day 1,M6,Miramar,LGD Gaming,1,8,34,42,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-06,Day 2,M7,Rondo,LGD Gaming,2,8,34,42,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-06,Day 2,M8,Erangel,LGD Gaming,0,8,34,42,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-06,Day 2,M9,Erangel,LGD Gaming,2,8,34,42,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-06,Day 2,M10,Erangel,LGD Gaming,9,8,34,42,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-06,Day 2,M11,Miramar,LGD Gaming,0,8,34,42,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-06,Day 2,M12,Miramar,LGD Gaming,4,8,34,42,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-05,Day 1,M1,Rondo,VARREL,3,15,24,39,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-05,Day 1,M2,Erangel,VARREL,1,15,24,39,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-05,Day 1,M3,Erangel,VARREL,6,15,24,39,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-05,Day 1,M4,Erangel,VARREL,1,15,24,39,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-05,Day 1,M5,Miramar,VARREL,0,15,24,39,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-05,Day 1,M6,Miramar,VARREL,11,15,24,39,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-06,Day 2,M7,Rondo,VARREL,1,15,24,39,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-06,Day 2,M8,Erangel,VARREL,3,15,24,39,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-06,Day 2,M9,Erangel,VARREL,9,15,24,39,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-06,Day 2,M10,Erangel,VARREL,2,15,24,39,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-06,Day 2,M11,Miramar,VARREL,2,15,24,39,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-06,Day 2,M12,Miramar,VARREL,0,15,24,39,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-05,Day 1,M1,Rondo,XForce Rejects,1,1,26,27,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-05,Day 1,M2,Erangel,XForce Rejects,4,1,26,27,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-05,Day 1,M3,Erangel,XForce Rejects,3,1,26,27,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-05,Day 1,M4,Erangel,XForce Rejects,0,1,26,27,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-05,Day 1,M5,Miramar,XForce Rejects,1,1,26,27,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-05,Day 1,M6,Miramar,XForce Rejects,10,1,26,27,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-06,Day 2,M7,Rondo,XForce Rejects,0,1,26,27,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-06,Day 2,M8,Erangel,XForce Rejects,3,1,26,27,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-06,Day 2,M9,Erangel,XForce Rejects,0,1,26,27,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-06,Day 2,M10,Erangel,XForce Rejects,2,1,26,27,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-06,Day 2,M11,Miramar,XForce Rejects,2,1,26,27,Stage final totals in place/elim/total columns
+PMGC 2026,Last Chance,,2026-12-06,Day 2,M12,Miramar,XForce Rejects,1,1,26,27,Stage final totals in place/elim/total columns
+PMGC 2026,Grand Finals,,2026-12-11,Day 1,M1,Rondo,Dplus,5,70,102,172,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-11,Day 1,M2,Erangel,Dplus,7,70,102,172,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-11,Day 1,M3,Erangel,Dplus,17,70,102,172,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-11,Day 1,M4,Erangel,Dplus,18,70,102,172,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-11,Day 1,M5,Miramar,Dplus,3,70,102,172,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-11,Day 1,M6,Miramar,Dplus,19,70,102,172,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-12,Day 2,M7,Rondo,Dplus,18,70,102,172,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-12,Day 2,M8,Erangel,Dplus,16,70,102,172,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-12,Day 2,M9,Erangel,Dplus,3,70,102,172,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-12,Day 2,M10,Erangel,Dplus,0,70,102,172,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-12,Day 2,M11,Miramar,Dplus,19,70,102,172,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-12,Day 2,M12,Miramar,Dplus,0,70,102,172,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-13,Day 3,M13,Rondo,Dplus,3,70,102,172,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-13,Day 3,M14,Erangel,Dplus,2,70,102,172,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-13,Day 3,M15,Erangel,Dplus,4,70,102,172,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-13,Day 3,M16,Erangel,Dplus,3,70,102,172,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-13,Day 3,M17,Miramar,Dplus,16,70,102,172,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-13,Day 3,M18,Miramar,Dplus,13,70,102,172,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-13,Day 3,M19,Erangel,Dplus,6,70,102,172,"Grand Finals match by match; place, elim and total columns show stage final totals; final match, no Smash winner, Dplus champion on total points"
+PMGC 2026,Grand Finals,,2026-12-11,Day 1,M1,Rondo,Gaming Stars Esports,7,51,101,152,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-11,Day 1,M2,Erangel,Gaming Stars Esports,5,51,101,152,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-11,Day 1,M3,Erangel,Gaming Stars Esports,14,51,101,152,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-11,Day 1,M4,Erangel,Gaming Stars Esports,16,51,101,152,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-11,Day 1,M5,Miramar,Gaming Stars Esports,10,51,101,152,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-11,Day 1,M6,Miramar,Gaming Stars Esports,14,51,101,152,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-12,Day 2,M7,Rondo,Gaming Stars Esports,12,51,101,152,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-12,Day 2,M8,Erangel,Gaming Stars Esports,9,51,101,152,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-12,Day 2,M9,Erangel,Gaming Stars Esports,4,51,101,152,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-12,Day 2,M10,Erangel,Gaming Stars Esports,9,51,101,152,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-12,Day 2,M11,Miramar,Gaming Stars Esports,4,51,101,152,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-12,Day 2,M12,Miramar,Gaming Stars Esports,19,51,101,152,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-13,Day 3,M13,Rondo,Gaming Stars Esports,7,51,101,152,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-13,Day 3,M14,Erangel,Gaming Stars Esports,2,51,101,152,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-13,Day 3,M15,Erangel,Gaming Stars Esports,12,51,101,152,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-13,Day 3,M16,Erangel,Gaming Stars Esports,3,51,101,152,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-13,Day 3,M17,Miramar,Gaming Stars Esports,3,51,101,152,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-13,Day 3,M18,Miramar,Gaming Stars Esports,0,51,101,152,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-13,Day 3,M19,Erangel,Gaming Stars Esports,2,51,101,152,"Grand Finals match by match; place, elim and total columns show stage final totals; final match, no Smash winner, Dplus champion on total points"
+PMGC 2026,Grand Finals,,2026-12-11,Day 1,M1,Rondo,Alpha7 Esports,13,49,95,144,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-11,Day 1,M2,Erangel,Alpha7 Esports,20,49,95,144,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-11,Day 1,M3,Erangel,Alpha7 Esports,2,49,95,144,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-11,Day 1,M4,Erangel,Alpha7 Esports,13,49,95,144,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-11,Day 1,M5,Miramar,Alpha7 Esports,0,49,95,144,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-11,Day 1,M6,Miramar,Alpha7 Esports,6,49,95,144,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-12,Day 2,M7,Rondo,Alpha7 Esports,8,49,95,144,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-12,Day 2,M8,Erangel,Alpha7 Esports,4,49,95,144,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-12,Day 2,M9,Erangel,Alpha7 Esports,10,49,95,144,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-12,Day 2,M10,Erangel,Alpha7 Esports,3,49,95,144,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-12,Day 2,M11,Miramar,Alpha7 Esports,1,49,95,144,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-12,Day 2,M12,Miramar,Alpha7 Esports,2,49,95,144,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-13,Day 3,M13,Rondo,Alpha7 Esports,17,49,95,144,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-13,Day 3,M14,Erangel,Alpha7 Esports,4,49,95,144,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-13,Day 3,M15,Erangel,Alpha7 Esports,8,49,95,144,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-13,Day 3,M16,Erangel,Alpha7 Esports,2,49,95,144,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-13,Day 3,M17,Miramar,Alpha7 Esports,16,49,95,144,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-13,Day 3,M18,Miramar,Alpha7 Esports,14,49,95,144,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-13,Day 3,M19,Erangel,Alpha7 Esports,1,49,95,144,"Grand Finals match by match; place, elim and total columns show stage final totals; final match, no Smash winner, Dplus champion on total points"
+PMGC 2026,Grand Finals,,2026-12-11,Day 1,M1,Rondo,Nongshim RedForce,16,55,87,142,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-11,Day 1,M2,Erangel,Nongshim RedForce,7,55,87,142,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-11,Day 1,M3,Erangel,Nongshim RedForce,6,55,87,142,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-11,Day 1,M4,Erangel,Nongshim RedForce,2,55,87,142,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-11,Day 1,M5,Miramar,Nongshim RedForce,14,55,87,142,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-11,Day 1,M6,Miramar,Nongshim RedForce,1,55,87,142,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-12,Day 2,M7,Rondo,Nongshim RedForce,4,55,87,142,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-12,Day 2,M8,Erangel,Nongshim RedForce,6,55,87,142,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-12,Day 2,M9,Erangel,Nongshim RedForce,5,55,87,142,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-12,Day 2,M10,Erangel,Nongshim RedForce,8,55,87,142,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-12,Day 2,M11,Miramar,Nongshim RedForce,1,55,87,142,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-12,Day 2,M12,Miramar,Nongshim RedForce,8,55,87,142,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-13,Day 3,M13,Rondo,Nongshim RedForce,11,55,87,142,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-13,Day 3,M14,Erangel,Nongshim RedForce,9,55,87,142,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-13,Day 3,M15,Erangel,Nongshim RedForce,0,55,87,142,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-13,Day 3,M16,Erangel,Nongshim RedForce,15,55,87,142,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-13,Day 3,M17,Miramar,Nongshim RedForce,5,55,87,142,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-13,Day 3,M18,Miramar,Nongshim RedForce,8,55,87,142,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-13,Day 3,M19,Erangel,Nongshim RedForce,16,55,87,142,"Grand Finals match by match; place, elim and total columns show stage final totals; final match, no Smash winner, Dplus champion on total points"
+PMGC 2026,Grand Finals,,2026-12-11,Day 1,M1,Rondo,Team Flash,1,55,87,142,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-11,Day 1,M2,Erangel,Team Flash,10,55,87,142,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-11,Day 1,M3,Erangel,Team Flash,9,55,87,142,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-11,Day 1,M4,Erangel,Team Flash,1,55,87,142,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-11,Day 1,M5,Miramar,Team Flash,16,55,87,142,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-11,Day 1,M6,Miramar,Team Flash,1,55,87,142,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-12,Day 2,M7,Rondo,Team Flash,2,55,87,142,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-12,Day 2,M8,Erangel,Team Flash,6,55,87,142,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-12,Day 2,M9,Erangel,Team Flash,2,55,87,142,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-12,Day 2,M10,Erangel,Team Flash,16,55,87,142,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-12,Day 2,M11,Miramar,Team Flash,5,55,87,142,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-12,Day 2,M12,Miramar,Team Flash,0,55,87,142,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-13,Day 3,M13,Rondo,Team Flash,8,55,87,142,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-13,Day 3,M14,Erangel,Team Flash,6,55,87,142,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-13,Day 3,M15,Erangel,Team Flash,13,55,87,142,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-13,Day 3,M16,Erangel,Team Flash,4,55,87,142,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-13,Day 3,M17,Miramar,Team Flash,20,55,87,142,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-13,Day 3,M18,Miramar,Team Flash,12,55,87,142,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-13,Day 3,M19,Erangel,Team Flash,10,55,87,142,"Grand Finals match by match; place, elim and total columns show stage final totals; final match, no Smash winner, Dplus champion on total points"
+PMGC 2026,Grand Finals,,2026-12-11,Day 1,M1,Rondo,Nigma Galaxy MEA,8,43,88,131,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-11,Day 1,M2,Erangel,Nigma Galaxy MEA,6,43,88,131,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-11,Day 1,M3,Erangel,Nigma Galaxy MEA,1,43,88,131,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-11,Day 1,M4,Erangel,Nigma Galaxy MEA,4,43,88,131,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-11,Day 1,M5,Miramar,Nigma Galaxy MEA,13,43,88,131,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-11,Day 1,M6,Miramar,Nigma Galaxy MEA,8,43,88,131,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-12,Day 2,M7,Rondo,Nigma Galaxy MEA,9,43,88,131,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-12,Day 2,M8,Erangel,Nigma Galaxy MEA,0,43,88,131,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-12,Day 2,M9,Erangel,Nigma Galaxy MEA,5,43,88,131,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-12,Day 2,M10,Erangel,Nigma Galaxy MEA,24,43,88,131,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-12,Day 2,M11,Miramar,Nigma Galaxy MEA,1,43,88,131,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-12,Day 2,M12,Miramar,Nigma Galaxy MEA,16,43,88,131,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-13,Day 3,M13,Rondo,Nigma Galaxy MEA,7,43,88,131,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-13,Day 3,M14,Erangel,Nigma Galaxy MEA,9,43,88,131,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-13,Day 3,M15,Erangel,Nigma Galaxy MEA,3,43,88,131,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-13,Day 3,M16,Erangel,Nigma Galaxy MEA,5,43,88,131,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-13,Day 3,M17,Miramar,Nigma Galaxy MEA,2,43,88,131,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-13,Day 3,M18,Miramar,Nigma Galaxy MEA,3,43,88,131,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-13,Day 3,M19,Erangel,Nigma Galaxy MEA,7,43,88,131,"Grand Finals match by match; place, elim and total columns show stage final totals; final match, no Smash winner, Dplus champion on total points"
+PMGC 2026,Grand Finals,,2026-12-11,Day 1,M1,Rondo,All Gamers,5,38,89,127,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-11,Day 1,M2,Erangel,All Gamers,11,38,89,127,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-11,Day 1,M3,Erangel,All Gamers,4,38,89,127,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-11,Day 1,M4,Erangel,All Gamers,1,38,89,127,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-11,Day 1,M5,Miramar,All Gamers,3,38,89,127,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-11,Day 1,M6,Miramar,All Gamers,4,38,89,127,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-12,Day 2,M7,Rondo,All Gamers,16,38,89,127,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-12,Day 2,M8,Erangel,All Gamers,16,38,89,127,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-12,Day 2,M9,Erangel,All Gamers,4,38,89,127,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-12,Day 2,M10,Erangel,All Gamers,16,38,89,127,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-12,Day 2,M11,Miramar,All Gamers,4,38,89,127,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-12,Day 2,M12,Miramar,All Gamers,13,38,89,127,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-13,Day 3,M13,Rondo,All Gamers,11,38,89,127,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-13,Day 3,M14,Erangel,All Gamers,3,38,89,127,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-13,Day 3,M15,Erangel,All Gamers,0,38,89,127,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-13,Day 3,M16,Erangel,All Gamers,5,38,89,127,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-13,Day 3,M17,Miramar,All Gamers,8,38,89,127,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-13,Day 3,M18,Miramar,All Gamers,1,38,89,127,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-13,Day 3,M19,Erangel,All Gamers,2,38,89,127,"Grand Finals match by match; place, elim and total columns show stage final totals; final match, no Smash winner, Dplus champion on total points"
+PMGC 2026,Grand Finals,,2026-12-11,Day 1,M1,Rondo,4Thrives Esports,7,38,84,122,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-11,Day 1,M2,Erangel,4Thrives Esports,1,38,84,122,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-11,Day 1,M3,Erangel,4Thrives Esports,13,38,84,122,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-11,Day 1,M4,Erangel,4Thrives Esports,8,38,84,122,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-11,Day 1,M5,Miramar,4Thrives Esports,4,38,84,122,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-11,Day 1,M6,Miramar,4Thrives Esports,1,38,84,122,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-12,Day 2,M7,Rondo,4Thrives Esports,7,38,84,122,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-12,Day 2,M8,Erangel,4Thrives Esports,7,38,84,122,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-12,Day 2,M9,Erangel,4Thrives Esports,15,38,84,122,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-12,Day 2,M10,Erangel,4Thrives Esports,1,38,84,122,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-12,Day 2,M11,Miramar,4Thrives Esports,2,38,84,122,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-12,Day 2,M12,Miramar,4Thrives Esports,3,38,84,122,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-13,Day 3,M13,Rondo,4Thrives Esports,5,38,84,122,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-13,Day 3,M14,Erangel,4Thrives Esports,7,38,84,122,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-13,Day 3,M15,Erangel,4Thrives Esports,2,38,84,122,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-13,Day 3,M16,Erangel,4Thrives Esports,2,38,84,122,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-13,Day 3,M17,Miramar,4Thrives Esports,4,38,84,122,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-13,Day 3,M18,Miramar,4Thrives Esports,21,38,84,122,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-13,Day 3,M19,Erangel,4Thrives Esports,12,38,84,122,"Grand Finals match by match; place, elim and total columns show stage final totals; final match, no Smash winner, Dplus champion on total points"
+PMGC 2026,Grand Finals,,2026-12-11,Day 1,M1,Rondo,Sharper Esports,19,38,71,109,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-11,Day 1,M2,Erangel,Sharper Esports,0,38,71,109,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-11,Day 1,M3,Erangel,Sharper Esports,0,38,71,109,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-11,Day 1,M4,Erangel,Sharper Esports,0,38,71,109,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-11,Day 1,M5,Miramar,Sharper Esports,6,38,71,109,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-11,Day 1,M6,Miramar,Sharper Esports,3,38,71,109,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-12,Day 2,M7,Rondo,Sharper Esports,11,38,71,109,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-12,Day 2,M8,Erangel,Sharper Esports,3,38,71,109,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-12,Day 2,M9,Erangel,Sharper Esports,11,38,71,109,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-12,Day 2,M10,Erangel,Sharper Esports,1,38,71,109,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-12,Day 2,M11,Miramar,Sharper Esports,13,38,71,109,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-12,Day 2,M12,Miramar,Sharper Esports,0,38,71,109,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-13,Day 3,M13,Rondo,Sharper Esports,22,38,71,109,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-13,Day 3,M14,Erangel,Sharper Esports,2,38,71,109,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-13,Day 3,M15,Erangel,Sharper Esports,4,38,71,109,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-13,Day 3,M16,Erangel,Sharper Esports,2,38,71,109,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-13,Day 3,M17,Miramar,Sharper Esports,8,38,71,109,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-13,Day 3,M18,Miramar,Sharper Esports,2,38,71,109,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-13,Day 3,M19,Erangel,Sharper Esports,2,38,71,109,"Grand Finals match by match; place, elim and total columns show stage final totals; final match, no Smash winner, Dplus champion on total points"
+PMGC 2026,Grand Finals,,2026-12-11,Day 1,M1,Rondo,AK Gold Esports,6,37,71,108,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-11,Day 1,M2,Erangel,AK Gold Esports,3,37,71,108,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-11,Day 1,M3,Erangel,AK Gold Esports,2,37,71,108,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-11,Day 1,M4,Erangel,AK Gold Esports,10,37,71,108,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-11,Day 1,M5,Miramar,AK Gold Esports,1,37,71,108,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-11,Day 1,M6,Miramar,AK Gold Esports,0,37,71,108,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-12,Day 2,M7,Rondo,AK Gold Esports,0,37,71,108,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-12,Day 2,M8,Erangel,AK Gold Esports,15,37,71,108,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-12,Day 2,M9,Erangel,AK Gold Esports,3,37,71,108,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-12,Day 2,M10,Erangel,AK Gold Esports,4,37,71,108,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-12,Day 2,M11,Miramar,AK Gold Esports,6,37,71,108,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-12,Day 2,M12,Miramar,AK Gold Esports,6,37,71,108,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-13,Day 3,M13,Rondo,AK Gold Esports,2,37,71,108,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-13,Day 3,M14,Erangel,AK Gold Esports,26,37,71,108,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-13,Day 3,M15,Erangel,AK Gold Esports,6,37,71,108,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-13,Day 3,M16,Erangel,AK Gold Esports,3,37,71,108,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-13,Day 3,M17,Miramar,AK Gold Esports,0,37,71,108,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-13,Day 3,M18,Miramar,AK Gold Esports,0,37,71,108,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-13,Day 3,M19,Erangel,AK Gold Esports,15,37,71,108,"Grand Finals match by match; place, elim and total columns show stage final totals; final match, no Smash winner, Dplus champion on total points"
+PMGC 2026,Grand Finals,,2026-12-11,Day 1,M1,Rondo,BRX MSM Esports,10,31,66,97,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-11,Day 1,M2,Erangel,BRX MSM Esports,5,31,66,97,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-11,Day 1,M3,Erangel,BRX MSM Esports,4,31,66,97,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-11,Day 1,M4,Erangel,BRX MSM Esports,1,31,66,97,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-11,Day 1,M5,Miramar,BRX MSM Esports,4,31,66,97,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-11,Day 1,M6,Miramar,BRX MSM Esports,3,31,66,97,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-12,Day 2,M7,Rondo,BRX MSM Esports,11,31,66,97,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-12,Day 2,M8,Erangel,BRX MSM Esports,0,31,66,97,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-12,Day 2,M9,Erangel,BRX MSM Esports,5,31,66,97,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-12,Day 2,M10,Erangel,BRX MSM Esports,0,31,66,97,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-12,Day 2,M11,Miramar,BRX MSM Esports,6,31,66,97,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-12,Day 2,M12,Miramar,BRX MSM Esports,7,31,66,97,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-13,Day 3,M13,Rondo,BRX MSM Esports,15,31,66,97,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-13,Day 3,M14,Erangel,BRX MSM Esports,5,31,66,97,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-13,Day 3,M15,Erangel,BRX MSM Esports,1,31,66,97,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-13,Day 3,M16,Erangel,BRX MSM Esports,10,31,66,97,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-13,Day 3,M17,Miramar,BRX MSM Esports,1,31,66,97,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-13,Day 3,M18,Miramar,BRX MSM Esports,2,31,66,97,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-13,Day 3,M19,Erangel,BRX MSM Esports,7,31,66,97,"Grand Finals match by match; place, elim and total columns show stage final totals; final match, no Smash winner, Dplus champion on total points"
+PMGC 2026,Grand Finals,,2026-12-11,Day 1,M1,Rondo,eArena,10,29,62,91,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-11,Day 1,M2,Erangel,eArena,1,29,62,91,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-11,Day 1,M3,Erangel,eArena,2,29,62,91,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-11,Day 1,M4,Erangel,eArena,0,29,62,91,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-11,Day 1,M5,Miramar,eArena,2,29,62,91,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-11,Day 1,M6,Miramar,eArena,2,29,62,91,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-12,Day 2,M7,Rondo,eArena,8,29,62,91,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-12,Day 2,M8,Erangel,eArena,0,29,62,91,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-12,Day 2,M9,Erangel,eArena,14,29,62,91,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-12,Day 2,M10,Erangel,eArena,1,29,62,91,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-12,Day 2,M11,Miramar,eArena,10,29,62,91,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-12,Day 2,M12,Miramar,eArena,1,29,62,91,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-13,Day 3,M13,Rondo,eArena,4,29,62,91,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-13,Day 3,M14,Erangel,eArena,1,29,62,91,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-13,Day 3,M15,Erangel,eArena,15,29,62,91,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-13,Day 3,M16,Erangel,eArena,16,29,62,91,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-13,Day 3,M17,Miramar,eArena,1,29,62,91,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-13,Day 3,M18,Miramar,eArena,1,29,62,91,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-13,Day 3,M19,Erangel,eArena,2,29,62,91,"Grand Finals match by match; place, elim and total columns show stage final totals; final match, no Smash winner, Dplus champion on total points"
+PMGC 2026,Grand Finals,,2026-12-11,Day 1,M1,Rondo,ULF Esports,7,20,66,86,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-11,Day 1,M2,Erangel,ULF Esports,10,20,66,86,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-11,Day 1,M3,Erangel,ULF Esports,5,20,66,86,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-11,Day 1,M4,Erangel,ULF Esports,9,20,66,86,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-11,Day 1,M5,Miramar,ULF Esports,5,20,66,86,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-11,Day 1,M6,Miramar,ULF Esports,9,20,66,86,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-12,Day 2,M7,Rondo,ULF Esports,13,20,66,86,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-12,Day 2,M8,Erangel,ULF Esports,2,20,66,86,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-12,Day 2,M9,Erangel,ULF Esports,4,20,66,86,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-12,Day 2,M10,Erangel,ULF Esports,0,20,66,86,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-12,Day 2,M11,Miramar,ULF Esports,6,20,66,86,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-12,Day 2,M12,Miramar,ULF Esports,1,20,66,86,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-13,Day 3,M13,Rondo,ULF Esports,2,20,66,86,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-13,Day 3,M14,Erangel,ULF Esports,2,20,66,86,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-13,Day 3,M15,Erangel,ULF Esports,3,20,66,86,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-13,Day 3,M16,Erangel,ULF Esports,1,20,66,86,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-13,Day 3,M17,Miramar,ULF Esports,2,20,66,86,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-13,Day 3,M18,Miramar,ULF Esports,2,20,66,86,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-13,Day 3,M19,Erangel,ULF Esports,3,20,66,86,"Grand Finals match by match; place, elim and total columns show stage final totals; final match, no Smash winner, Dplus champion on total points"
+PMGC 2026,Grand Finals,,2026-12-11,Day 1,M1,Rondo,S2G Esports,12,19,67,86,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-11,Day 1,M2,Erangel,S2G Esports,2,19,67,86,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-11,Day 1,M3,Erangel,S2G Esports,12,19,67,86,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-11,Day 1,M4,Erangel,S2G Esports,0,19,67,86,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-11,Day 1,M5,Miramar,S2G Esports,0,19,67,86,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-11,Day 1,M6,Miramar,S2G Esports,1,19,67,86,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-12,Day 2,M7,Rondo,S2G Esports,1,19,67,86,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-12,Day 2,M8,Erangel,S2G Esports,1,19,67,86,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-12,Day 2,M9,Erangel,S2G Esports,7,19,67,86,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-12,Day 2,M10,Erangel,S2G Esports,0,19,67,86,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-12,Day 2,M11,Miramar,S2G Esports,7,19,67,86,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-12,Day 2,M12,Miramar,S2G Esports,2,19,67,86,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-13,Day 3,M13,Rondo,S2G Esports,16,19,67,86,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-13,Day 3,M14,Erangel,S2G Esports,1,19,67,86,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-13,Day 3,M15,Erangel,S2G Esports,7,19,67,86,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-13,Day 3,M16,Erangel,S2G Esports,2,19,67,86,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-13,Day 3,M17,Miramar,S2G Esports,6,19,67,86,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-13,Day 3,M18,Miramar,S2G Esports,8,19,67,86,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-13,Day 3,M19,Erangel,S2G Esports,1,19,67,86,"Grand Finals match by match; place, elim and total columns show stage final totals; final match, no Smash winner, Dplus champion on total points"
+PMGC 2026,Grand Finals,,2026-12-11,Day 1,M1,Rondo,OLD NOT,4,15,62,77,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-11,Day 1,M2,Erangel,OLD NOT,0,15,62,77,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-11,Day 1,M3,Erangel,OLD NOT,1,15,62,77,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-11,Day 1,M4,Erangel,OLD NOT,6,15,62,77,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-11,Day 1,M5,Miramar,OLD NOT,4,15,62,77,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-11,Day 1,M6,Miramar,OLD NOT,9,15,62,77,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-12,Day 2,M7,Rondo,OLD NOT,7,15,62,77,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-12,Day 2,M8,Erangel,OLD NOT,1,15,62,77,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-12,Day 2,M9,Erangel,OLD NOT,1,15,62,77,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-12,Day 2,M10,Erangel,OLD NOT,5,15,62,77,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-12,Day 2,M11,Miramar,OLD NOT,1,15,62,77,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-12,Day 2,M12,Miramar,OLD NOT,6,15,62,77,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-13,Day 3,M13,Rondo,OLD NOT,0,15,62,77,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-13,Day 3,M14,Erangel,OLD NOT,0,15,62,77,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-13,Day 3,M15,Erangel,OLD NOT,4,15,62,77,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-13,Day 3,M16,Erangel,OLD NOT,18,15,62,77,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-13,Day 3,M17,Miramar,OLD NOT,1,15,62,77,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-13,Day 3,M18,Miramar,OLD NOT,5,15,62,77,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-13,Day 3,M19,Erangel,OLD NOT,4,15,62,77,"Grand Finals match by match; place, elim and total columns show stage final totals; final match, no Smash winner, Dplus champion on total points"
+PMGC 2026,Grand Finals,,2026-12-11,Day 1,M1,Rondo,Team SouL,6,20,47,67,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-11,Day 1,M2,Erangel,Team SouL,1,20,47,67,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-11,Day 1,M3,Erangel,Team SouL,1,20,47,67,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-11,Day 1,M4,Erangel,Team SouL,3,20,47,67,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-11,Day 1,M5,Miramar,Team SouL,7,20,47,67,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-11,Day 1,M6,Miramar,Team SouL,10,20,47,67,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-12,Day 2,M7,Rondo,Team SouL,2,20,47,67,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-12,Day 2,M8,Erangel,Team SouL,4,20,47,67,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-12,Day 2,M9,Erangel,Team SouL,0,20,47,67,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-12,Day 2,M10,Erangel,Team SouL,3,20,47,67,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-12,Day 2,M11,Miramar,Team SouL,6,20,47,67,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-12,Day 2,M12,Miramar,Team SouL,2,20,47,67,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-13,Day 3,M13,Rondo,Team SouL,2,20,47,67,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-13,Day 3,M14,Erangel,Team SouL,10,20,47,67,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-13,Day 3,M15,Erangel,Team SouL,7,20,47,67,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-13,Day 3,M16,Erangel,Team SouL,1,20,47,67,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-13,Day 3,M17,Miramar,Team SouL,0,20,47,67,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-13,Day 3,M18,Miramar,Team SouL,1,20,47,67,"Grand Finals match by match; place, elim and total columns show stage final totals"
+PMGC 2026,Grand Finals,,2026-12-13,Day 3,M19,Erangel,Team SouL,1,20,47,67,"Grand Finals match by match; place, elim and total columns show stage final totals; final match, no Smash winner, Dplus champion on total points"
